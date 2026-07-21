@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/OfficePilot.Api/OfficePilot.Api.csproj" />
+  <Project Path="tests/OfficePilot.Tests/OfficePilot.Tests.csproj" />
+</Solution>
+
